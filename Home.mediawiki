@@ -18,38 +18,6 @@ La ulticampy utiliza el sistema de autonivelado del eje Z implementado en la ult
 
 Los casquillos de bronce para el deslizamiento de los ejes X e Y no tienen mantenimiento, con lo que mejora la fiabilidad y mantenimiento respecto a los rodamientos lineales
 
-==Vídeos==
-
-<videoflash>PvSb6UFu1to</videoflash>
-<videoflash>lrTBd0YqdVE</videoflash>
-<videoflash>YYdzM99KZmc</videoflash>
-
-==Galería==
-
-::<gallery>
-Archivo:Ulticampy_1.jpg
-Archivo:Ulticampy_2.jpg
-Archivo:Ulticampy_3.jpg
-Archivo:Ulticampy_4.jpg
-Archivo:Ulticampy_5.jpg
-Archivo:Ulticampy_6.jpg
-Archivo:Ulticampy_7.jpg
-Archivo:Ulticampy_8.jpg
-Archivo:Ulticampy_9.jpg
-Archivo:Ulticampy_10.jpg
-</gallery>
-
-::<gallery>
-Archivo:Ulticampy_11.jpg
-Archivo:Ulticampy_12.jpg
-Archivo:Ulticampy_13.jpg
-Archivo:Ulticampy_14.jpg
-Archivo:Ulticampy_15.jpg
-Archivo:Ulticampy_16.jpg
-Archivo:Ulticampy_17.jpg
-Archivo:Ulticampy_18.jpg
-Archivo:Ulticampy_19.jpg
-</gallery>
 =Materiales=
 
 ==Paneles==
